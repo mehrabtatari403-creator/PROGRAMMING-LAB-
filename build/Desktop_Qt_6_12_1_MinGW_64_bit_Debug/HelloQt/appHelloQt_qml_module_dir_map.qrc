@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/HelloQt">C:/Users/Hp/Documents/HelloQt/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/HelloQt</file>
+
+  </qresource>
+</RCC>

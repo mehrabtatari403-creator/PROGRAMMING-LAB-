@@ -1,0 +1,22 @@
+# Qt Creator user settings
+*.user
+*.user.*
+
+# Build folders
+build/
+cmake-build-*/
+
+# Generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+.ninja_deps
+.ninja_log
+
+# Executables and debug files
+*.exe
+*.dll
+*.o
+*.obj
+*.pdb

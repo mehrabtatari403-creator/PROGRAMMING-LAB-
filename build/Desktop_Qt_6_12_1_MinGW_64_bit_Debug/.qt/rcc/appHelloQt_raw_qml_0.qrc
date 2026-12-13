@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="/qt/qml/HelloQt/">
+    <file alias="Main.qml">C:/Users/Hp/Documents/HelloQt/Main.qml</file>
+    <file alias="StockPage.qml">C:/Users/Hp/Documents/HelloQt/StockPage.qml</file>
+    <file alias="PurchasePage.qml">C:/Users/Hp/Documents/HelloQt/PurchasePage.qml</file>
+    <file alias="PurchaseHistory.qml">C:/Users/Hp/Documents/HelloQt/PurchaseHistory.qml</file>
+  </qresource>
+</RCC>
+

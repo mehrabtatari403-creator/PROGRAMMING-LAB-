@@ -1,0 +1,10 @@
+module HelloQt
+export 254.254
+typeinfo appHelloQt.qmltypes
+prefer :/qt/qml/HelloQt/
+Main 254.0 Main.qml
+StockPage 254.0 StockPage.qml
+PurchasePage 254.0 PurchasePage.qml
+PurchaseHistory 254.0 PurchaseHistory.qml
+depends QtQuick
+

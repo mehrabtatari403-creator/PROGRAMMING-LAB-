@@ -1,0 +1,241 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-32c7f3403b4ba41732f3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "HelloQt",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-d62faeb01e426a91e7bd.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-3bcb4f712c1ede016571.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-b9a186aaab9eaf7c14ca.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-e137e8b85b66c3c7f5d7.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-1d793ca069fa573952b5.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHelloQt::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHelloQt-Debug-16266434f843d0e1e222.json",
+					"name" : "appHelloQt",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHelloQt_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHelloQt_autogen-Debug-fa1184021bdb7a0d5169.json",
+					"name" : "appHelloQt_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHelloQt_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHelloQt_autogen_timestamp_deps-Debug-41bcc6bd8601143e186f.json",
+					"name" : "appHelloQt_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHelloQt_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHelloQt_copy_qml-Debug-ee785f9b77991cd505e4.json",
+					"name" : "appHelloQt_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHelloQt_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHelloQt_copy_res-Debug-b5ed2347bae95a02600c.json",
+					"name" : "appHelloQt_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHelloQt_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHelloQt_qmlimportscan-Debug-9643109fa6716c9d8b74.json",
+					"name" : "appHelloQt_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHelloQt_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHelloQt_qmllint-Debug-bbccc4a3e1f3917652cf.json",
+					"name" : "appHelloQt_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHelloQt_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHelloQt_qmllint_json-Debug-6ea2f2ffd79d69d24d3b.json",
+					"name" : "appHelloQt_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHelloQt_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHelloQt_qmllint_module-Debug-84512a2cb521de65700c.json",
+					"name" : "appHelloQt_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHelloQt_qmlpreview::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHelloQt_qmlpreview-Debug-d4178ca76054462ace3e.json",
+					"name" : "appHelloQt_qmlpreview",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appHelloQt_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appHelloQt_qmltyperegistration-Debug-f9c0127e8b6f85572349.json",
+					"name" : "appHelloQt_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clean_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clean_qml_context_properties-Debug-05e19cc5a57bfd1f36cf.json",
+					"name" : "clean_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dump_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dump_qml_context_properties-Debug-69c2fa0db24f50d5782f.json",
+					"name" : "dump_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_finalqtconf_appHelloQt::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_finalqtconf_appHelloQt-Debug-5c832ed8cc36287f09c4.json",
+					"name" : "generate_finalqtconf_appHelloQt",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_qmlls_build_ini_file-Debug-3956295b1cf4c669daab.json",
+					"name" : "generate_qmlls_build_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appHelloQt_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appHelloQt_aotstats_target-Debug-237eff76c3ed79786100.json",
+					"name" : "module_appHelloQt_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/Hp/Documents/HelloQt/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug",
+		"source" : "C:/Users/Hp/Documents/HelloQt"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

@@ -1,0 +1,8 @@
+--resource
+C:/Users/Hp/Documents/HelloQt/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/.qt/rcc/qmake_HelloQt.qrc
+--resource
+C:/Users/Hp/Documents/HelloQt/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/.qt/rcc/appHelloQt_raw_qml_0.qrc
+/qt/qml/HelloQt/Main.qml
+/qt/qml/HelloQt/StockPage.qml
+/qt/qml/HelloQt/PurchasePage.qml
+/qt/qml/HelloQt/PurchaseHistory.qml
