@@ -1,0 +1,18 @@
+--bare
+-I
+/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build
+-I
+/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/GroceryPOS
+-I
+/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build
+-I
+/usr/lib/x86_64-linux-gnu/qt6/qml
+--resource
+/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.qt/rcc/qmake_GroceryPOS.qrc
+--resource
+/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.qt/rcc/appGroceryPOS_raw_qml_0.qrc
+/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/Main.qml
+/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/Billing.qml
+/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/Management.qml
+--json
+/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/appGroceryPOS_qmllint.json

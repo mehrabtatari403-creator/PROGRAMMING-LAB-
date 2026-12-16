@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/GroceryPOS">/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/Desktop-Debug/GroceryPOS</file>
+
+  </qresource>
+</RCC>

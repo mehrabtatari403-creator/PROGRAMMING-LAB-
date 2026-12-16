@@ -1,0 +1,7 @@
+module GroceryPOS
+typeinfo appGroceryPOS.qmltypes
+prefer :/qt/qml/GroceryPOS/
+Main 254.0 Main.qml
+Billing 254.0 Billing.qml
+depends QtQuick
+

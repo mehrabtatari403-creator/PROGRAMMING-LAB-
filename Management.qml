@@ -4,6 +4,8 @@ import QtQuick.Layouts
 
 Rectangle {
     color: "#F5F5F5"
+    property int totalAmount: 0
+    property int totalMembers: 4
 
     ColumnLayout {
         anchors.fill: parent
@@ -35,9 +37,9 @@ Rectangle {
             text: "Add Expense"
             onClicked: {
                 if(expenseName.text !== "" && expenseAmount.text !== "") {
-                    expenseModel.append({"name": expenseName.text, "amount": expenseAmount.text})
-                    expenseName.text = ""
-                    expenseAmount.text = ""
+                    totalAmount += parseInt(expenseAmount.text)
+expenseModel.append({"name": expenseName.text, "amount": expenseAmount.text})
+expenseName.text = ""
                 }
             }
         }
@@ -59,5 +61,20 @@ Rectangle {
                 }
             }
         }
+        Rectangle {
+    Layout.fillWidth: true
+    height: 110
+    color: "#DCEEFF"
+    radius: 10
+
+    ColumnLayout {
+        anchors.fill: parent
+        anchors.margins: 12
+
+        Text { text: "Monthly Report"; font.pixelSize: 20; font.bold: true }
+        Text { text: "Total Expense: Rs " + totalAmount; font.pixelSize: 16 }
+        Text { text: "Per Member Share: Rs " + (totalMembers > 0 ? totalAmount / totalMembers : 0); font.pixelSize: 16 }
+    }
+}
     }
 }

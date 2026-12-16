@@ -1,0 +1,14 @@
+-rootPath
+/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-
+-cmake-output
+-output-file
+/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.qt/qml_imports/appGroceryPOS_conf.cmake
+-importPath
+/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build
+-importPath
+/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/GroceryPOS
+-importPath
+/usr/lib/x86_64-linux-gnu/qt6/qml
+-qrcFiles
+/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.qt/rcc/qmake_GroceryPOS.qrc
+/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.qt/rcc/appGroceryPOS_raw_qml_0.qrc
