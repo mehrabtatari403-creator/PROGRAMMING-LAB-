@@ -26,6 +26,13 @@ namespace _qt_qml_GroceryPOS_Management_qml {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
+namespace _qt_qml_GroceryPOS_Customers_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
 
 }
 namespace {
@@ -43,6 +50,7 @@ Registry::Registry() {
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/GroceryPOS/Main.qml"), &QmlCacheGeneratedCode::_qt_qml_GroceryPOS_Main_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/GroceryPOS/Billing.qml"), &QmlCacheGeneratedCode::_qt_qml_GroceryPOS_Billing_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/GroceryPOS/Management.qml"), &QmlCacheGeneratedCode::_qt_qml_GroceryPOS_Management_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/GroceryPOS/Customers.qml"), &QmlCacheGeneratedCode::_qt_qml_GroceryPOS_Customers_qml::unit);
     QQmlPrivate::RegisterQmlUnitCacheHook registration;
     registration.structVersion = 0;
     registration.lookupCachedQmlUnit = &lookupCachedUnit;

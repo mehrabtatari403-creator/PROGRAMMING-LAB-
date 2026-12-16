@@ -23,6 +23,7 @@ qt_add_qml_module(appGroceryPOS
     Main.qml
     Billing.qml
     Management.qml
+    Customers.qml
 )
 
 

@@ -10,7 +10,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "visible",
-                            "line": 17,
+                            "line": 18,
                             "message": "Cannot access value for name showBilling"
                         },
                         {
@@ -18,7 +18,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 15,
+                            "line": 16,
                             "message": ""
                         },
                         {
@@ -26,7 +26,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 20,
+                            "line": 21,
                             "message": ""
                         },
                         {
@@ -34,7 +34,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 27,
+                            "line": 28,
                             "message": ""
                         },
                         {
@@ -42,7 +42,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 33,
+                            "line": 34,
                             "message": ""
                         },
                         {
@@ -50,7 +50,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 39,
+                            "line": 40,
                             "message": ""
                         },
                         {
@@ -58,15 +58,15 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
+                            "line": 45,
+                            "message": "Could not find signal \"clicked\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 43,
+                            "durationMicroseconds": 0,
+                            "functionName": "horizontalCenter",
                             "line": 44,
-                            "message": "Could not find signal \"clicked\"."
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 43,
-                            "durationMicroseconds": 0,
-                            "functionName": "horizontalCenter",
-                            "line": 43,
                             "message": "Could not find property \"horizontalCenter\"."
                         },
                         {
@@ -74,7 +74,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 49,
+                            "line": 50,
                             "message": "Could not find signal \"clicked\"."
                         },
                         {
@@ -82,24 +82,24 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 48,
+                            "line": 49,
                             "message": "Could not find property \"horizontalCenter\"."
                         },
                         {
                             "codegenResult": 2,
-                            "column": 18,
+                            "column": 16,
                             "durationMicroseconds": 0,
-                            "functionName": "visible",
-                            "line": 57,
-                            "message": "Cannot access value for name showBilling"
+                            "functionName": "onClicked",
+                            "line": 55,
+                            "message": "Could not find signal \"clicked\"."
                         },
                         {
-                            "codegenResult": 0,
-                            "column": 23,
+                            "codegenResult": 2,
+                            "column": 31,
                             "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 56,
-                            "message": ""
+                            "functionName": "horizontalCenter",
+                            "line": 54,
+                            "message": "Could not find property \"horizontalCenter\"."
                         },
                         {
                             "codegenResult": 2,
@@ -107,7 +107,7 @@
                             "durationMicroseconds": 0,
                             "functionName": "visible",
                             "line": 63,
-                            "message": "Cannot access value for name showManagement"
+                            "message": "Cannot access value for name showBilling"
                         },
                         {
                             "codegenResult": 0,
@@ -115,6 +115,38 @@
                             "durationMicroseconds": 0,
                             "functionName": "fill",
                             "line": 62,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 18,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 69,
+                            "message": "Cannot access value for name showManagement"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 68,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 18,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 73,
+                            "message": "Cannot access value for name showCustomers"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 72,
                             "message": ""
                         }
                     ],

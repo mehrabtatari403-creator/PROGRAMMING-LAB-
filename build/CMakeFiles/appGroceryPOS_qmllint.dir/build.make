@@ -70,6 +70,7 @@ CMakeFiles/appGroceryPOS_qmllint: /usr/lib/qt6/bin/qmllint
 CMakeFiles/appGroceryPOS_qmllint: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/Main.qml
 CMakeFiles/appGroceryPOS_qmllint: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/Billing.qml
 CMakeFiles/appGroceryPOS_qmllint: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/Management.qml
+CMakeFiles/appGroceryPOS_qmllint: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/Customers.qml
 CMakeFiles/appGroceryPOS_qmllint: .rcc/qmllint/appGroceryPOS.rsp
 	cd "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-" && /usr/lib/qt6/bin/qmllint @/home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/build/.rcc/qmllint/appGroceryPOS.rsp
 

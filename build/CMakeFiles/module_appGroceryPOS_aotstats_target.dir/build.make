@@ -71,6 +71,7 @@ CMakeFiles/module_appGroceryPOS_aotstats_target: .rcc/qmlcache/module_appGrocery
 .rcc/qmlcache/module_appGroceryPOS.aotstats: .rcc/qmlcache/appGroceryPOS_Main_qml.cpp.aotstats
 .rcc/qmlcache/module_appGroceryPOS.aotstats: .rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.aotstats
 .rcc/qmlcache/module_appGroceryPOS.aotstats: .rcc/qmlcache/appGroceryPOS_Management_qml.cpp.aotstats
+.rcc/qmlcache/module_appGroceryPOS.aotstats: .rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.aotstats
 .rcc/qmlcache/module_appGroceryPOS.aotstats: .rcc/qmlcache/module_appGroceryPOS.aotstatslist
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Generating .rcc/qmlcache/module_appGroceryPOS.aotstats"
 	/usr/lib/qt6/libexec/qmlaotstats aggregate /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/build/.rcc/qmlcache/module_appGroceryPOS.aotstatslist /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/build/.rcc/qmlcache/module_appGroceryPOS.aotstats
@@ -88,13 +89,26 @@ CMakeFiles/module_appGroceryPOS_aotstats_target: .rcc/qmlcache/module_appGrocery
 .rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.aotstats: .rcc/qmlcache/appGroceryPOS_Billing_qml.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.aotstats
 
+.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp: /usr/lib/qt6/libexec/qmlcachegen
+.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/Customers.qml
+.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp: .qt/rcc/qmake_GroceryPOS.qrc
+.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp: .qt/rcc/appGroceryPOS_raw_qml_0.qrc
+.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp: GroceryPOS/appGroceryPOS.qmltypes
+.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp: GroceryPOS/qmldir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Generating .rcc/qmlcache/appGroceryPOS_Customers_qml.cpp, .rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.aotstats"
+	/usr/bin/cmake -E make_directory "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.rcc/qmlcache"
+	/usr/lib/qt6/libexec/qmlcachegen --bare --resource-path /qt/qml/GroceryPOS/Customers.qml -I "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build" -I /usr/lib/x86_64-linux-gnu/qt6/qml -i "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/GroceryPOS/qmldir" --resource "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.qt/rcc/qmake_GroceryPOS.qrc" --resource "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.qt/rcc/appGroceryPOS_raw_qml_0.qrc" --dump-aot-stats "--module-id=GroceryPOS(appGroceryPOS)" -o "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp" "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/Customers.qml"
+
+.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.aotstats: .rcc/qmlcache/appGroceryPOS_Customers_qml.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.aotstats
+
 .rcc/qmlcache/appGroceryPOS_Main_qml.cpp: /usr/lib/qt6/libexec/qmlcachegen
 .rcc/qmlcache/appGroceryPOS_Main_qml.cpp: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/Main.qml
 .rcc/qmlcache/appGroceryPOS_Main_qml.cpp: .qt/rcc/qmake_GroceryPOS.qrc
 .rcc/qmlcache/appGroceryPOS_Main_qml.cpp: .qt/rcc/appGroceryPOS_raw_qml_0.qrc
 .rcc/qmlcache/appGroceryPOS_Main_qml.cpp: GroceryPOS/appGroceryPOS.qmltypes
 .rcc/qmlcache/appGroceryPOS_Main_qml.cpp: GroceryPOS/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Generating .rcc/qmlcache/appGroceryPOS_Main_qml.cpp, .rcc/qmlcache/appGroceryPOS_Main_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Generating .rcc/qmlcache/appGroceryPOS_Main_qml.cpp, .rcc/qmlcache/appGroceryPOS_Main_qml.cpp.aotstats"
 	/usr/bin/cmake -E make_directory "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.rcc/qmlcache"
 	/usr/lib/qt6/libexec/qmlcachegen --bare --resource-path /qt/qml/GroceryPOS/Main.qml -I "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build" -I /usr/lib/x86_64-linux-gnu/qt6/qml -i "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/GroceryPOS/qmldir" --resource "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.qt/rcc/qmake_GroceryPOS.qrc" --resource "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.qt/rcc/appGroceryPOS_raw_qml_0.qrc" --dump-aot-stats "--module-id=GroceryPOS(appGroceryPOS)" -o "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.rcc/qmlcache/appGroceryPOS_Main_qml.cpp" "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/Main.qml"
 
@@ -107,7 +121,7 @@ CMakeFiles/module_appGroceryPOS_aotstats_target: .rcc/qmlcache/module_appGrocery
 .rcc/qmlcache/appGroceryPOS_Management_qml.cpp: .qt/rcc/appGroceryPOS_raw_qml_0.qrc
 .rcc/qmlcache/appGroceryPOS_Management_qml.cpp: GroceryPOS/appGroceryPOS.qmltypes
 .rcc/qmlcache/appGroceryPOS_Management_qml.cpp: GroceryPOS/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Generating .rcc/qmlcache/appGroceryPOS_Management_qml.cpp, .rcc/qmlcache/appGroceryPOS_Management_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_5) "Generating .rcc/qmlcache/appGroceryPOS_Management_qml.cpp, .rcc/qmlcache/appGroceryPOS_Management_qml.cpp.aotstats"
 	/usr/bin/cmake -E make_directory "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.rcc/qmlcache"
 	/usr/lib/qt6/libexec/qmlcachegen --bare --resource-path /qt/qml/GroceryPOS/Management.qml -I "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build" -I /usr/lib/x86_64-linux-gnu/qt6/qml -i "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/GroceryPOS/qmldir" --resource "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.qt/rcc/qmake_GroceryPOS.qrc" --resource "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.qt/rcc/appGroceryPOS_raw_qml_0.qrc" --dump-aot-stats "--module-id=GroceryPOS(appGroceryPOS)" -o "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.rcc/qmlcache/appGroceryPOS_Management_qml.cpp" "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/Management.qml"
 
@@ -119,6 +133,8 @@ CMakeFiles/module_appGroceryPOS_aotstats_target.dir/codegen:
 
 module_appGroceryPOS_aotstats_target: .rcc/qmlcache/appGroceryPOS_Billing_qml.cpp
 module_appGroceryPOS_aotstats_target: .rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.aotstats
+module_appGroceryPOS_aotstats_target: .rcc/qmlcache/appGroceryPOS_Customers_qml.cpp
+module_appGroceryPOS_aotstats_target: .rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.aotstats
 module_appGroceryPOS_aotstats_target: .rcc/qmlcache/appGroceryPOS_Main_qml.cpp
 module_appGroceryPOS_aotstats_target: .rcc/qmlcache/appGroceryPOS_Main_qml.cpp.aotstats
 module_appGroceryPOS_aotstats_target: .rcc/qmlcache/appGroceryPOS_Management_qml.cpp

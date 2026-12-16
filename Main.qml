@@ -9,12 +9,13 @@ ApplicationWindow {
 
     property bool showBilling: false
     property bool showManagement: false
+    property bool showCustomers: false
 
     // SPLASH SCREEN
     Rectangle {
         anchors.fill: parent
         color: "#1DB954"
-        visible: !showBilling && !showManagement
+        visible: !showBilling && !showManagement && !showCustomers
 
         Column {
             anchors.centerIn: parent
@@ -48,6 +49,11 @@ ApplicationWindow {
                 anchors.horizontalCenter: parent.horizontalCenter
                 onClicked: showManagement = true
             }
+            Button {
+    text: "Go to Customers & Credit →"
+    anchors.horizontalCenter: parent.horizontalCenter
+    onClicked: showCustomers = true
+}
         }
     }
 
@@ -61,5 +67,9 @@ ApplicationWindow {
     Management {
         anchors.fill: parent
         visible: showManagement
+    }
+    Customers {
+        anchors.fill: parent
+        visible: showCustomers
     }
 }

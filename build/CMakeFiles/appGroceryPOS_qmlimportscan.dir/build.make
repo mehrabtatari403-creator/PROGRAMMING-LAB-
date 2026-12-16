@@ -74,6 +74,7 @@ CMakeFiles/appGroceryPOS_qmlimportscan: .qt/qml_imports/appGroceryPOS_build.cmak
 .qt/qml_imports/appGroceryPOS_build.cmake: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/Main.qml
 .qt/qml_imports/appGroceryPOS_build.cmake: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/Billing.qml
 .qt/qml_imports/appGroceryPOS_build.cmake: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/Management.qml
+.qt/qml_imports/appGroceryPOS_build.cmake: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/Customers.qml
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Running qmlimportscanner for appGroceryPOS"
 	cd "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-" && /usr/lib/qt6/libexec/qmlimportscanner "@/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.qt/qml_imports/appGroceryPOS_build.rsp"
 

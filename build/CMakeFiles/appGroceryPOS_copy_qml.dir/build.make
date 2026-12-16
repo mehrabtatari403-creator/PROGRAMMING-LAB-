@@ -72,6 +72,7 @@ CMakeFiles/appGroceryPOS_copy_qml: .qt/appGroceryPOS_qml.txt
 .qt/appGroceryPOS_qml.txt: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/Main.qml
 .qt/appGroceryPOS_qml.txt: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/Billing.qml
 .qt/appGroceryPOS_qml.txt: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/Management.qml
+.qt/appGroceryPOS_qml.txt: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/Customers.qml
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Copying appGroceryPOS qml sources into build dir"
 	/usr/bin/cmake "-DFILES_INFO_PATH=/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.qt/appGroceryPOS_qml.cmake" -P /usr/lib/x86_64-linux-gnu/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
 

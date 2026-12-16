@@ -144,27 +144,41 @@ GroceryPOS/appGroceryPOS.qmltypes: appgrocerypos_qmltyperegistrations.cpp
 .rcc/qmlcache/appGroceryPOS_Management_qml.cpp.aotstats: .rcc/qmlcache/appGroceryPOS_Management_qml.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/appGroceryPOS_Management_qml.cpp.aotstats
 
+.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp: /usr/lib/qt6/libexec/qmlcachegen
+.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/Customers.qml
+.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp: .qt/rcc/qmake_GroceryPOS.qrc
+.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp: .qt/rcc/appGroceryPOS_raw_qml_0.qrc
+.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp: GroceryPOS/appGroceryPOS.qmltypes
+.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp: GroceryPOS/qmldir
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_8) "Generating .rcc/qmlcache/appGroceryPOS_Customers_qml.cpp, .rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.aotstats"
+	/usr/bin/cmake -E make_directory "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.rcc/qmlcache"
+	/usr/lib/qt6/libexec/qmlcachegen --bare --resource-path /qt/qml/GroceryPOS/Customers.qml -I "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build" -I /usr/lib/x86_64-linux-gnu/qt6/qml -i "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/GroceryPOS/qmldir" --resource "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.qt/rcc/qmake_GroceryPOS.qrc" --resource "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.qt/rcc/appGroceryPOS_raw_qml_0.qrc" --dump-aot-stats "--module-id=GroceryPOS(appGroceryPOS)" -o "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp" "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/Customers.qml"
+
+.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.aotstats: .rcc/qmlcache/appGroceryPOS_Customers_qml.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate .rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.aotstats
+
 .qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/Main.qml
 .qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/Billing.qml
 .qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/Management.qml
+.qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/Customers.qml
 .qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp: .qt/rcc/appGroceryPOS_raw_qml_0.qrc
 .qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp: /usr/lib/qt6/libexec/rcc
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_8) "Running rcc for resource appGroceryPOS_raw_qml_0"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_9) "Running rcc for resource appGroceryPOS_raw_qml_0"
 	/usr/lib/qt6/libexec/rcc --output "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp" --name appGroceryPOS_raw_qml_0 "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.qt/rcc/appGroceryPOS_raw_qml_0.qrc"
 
 appGroceryPOS_autogen/timestamp: /usr/lib/qt6/libexec/moc
 appGroceryPOS_autogen/timestamp: CMakeFiles/appGroceryPOS.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_9) "Automatic MOC and UIC for target appGroceryPOS"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_10) "Automatic MOC and UIC for target appGroceryPOS"
 	/usr/bin/cmake -E cmake_autogen "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles/appGroceryPOS_autogen.dir/AutogenInfo.json" ""
 	/usr/bin/cmake -E touch "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/appGroceryPOS_autogen/timestamp"
 
 meta_types/appGroceryPOS_json_file_list.txt: /usr/lib/qt6/libexec/cmake_automoc_parser
 meta_types/appGroceryPOS_json_file_list.txt: appGroceryPOS_autogen/timestamp
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_10) "Running AUTOMOC file extraction for target appGroceryPOS"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_11) "Running AUTOMOC file extraction for target appGroceryPOS"
 	/usr/lib/qt6/libexec/cmake_automoc_parser --cmake-autogen-cache-file "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles/appGroceryPOS_autogen.dir/ParseCache.txt" --cmake-autogen-info-file "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles/appGroceryPOS_autogen.dir/AutogenInfo.json" --output-file-path "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/meta_types/appGroceryPOS_json_file_list.txt" --timestamp-file-path "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/meta_types/appGroceryPOS_json_file_list.txt.timestamp" --cmake-autogen-include-dir-path "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/appGroceryPOS_autogen/include"
 
 meta_types/qt6appgrocerypos_metatypes.json: meta_types/qt6appgrocerypos_metatypes.json.gen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_11) "Generating meta_types/qt6appgrocerypos_metatypes.json"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_12) "Generating meta_types/qt6appgrocerypos_metatypes.json"
 	/usr/bin/cmake -E true
 
 CMakeFiles/appGroceryPOS.dir/codegen:
@@ -173,7 +187,7 @@ CMakeFiles/appGroceryPOS.dir/codegen:
 CMakeFiles/appGroceryPOS.dir/appGroceryPOS_autogen/mocs_compilation.cpp.o: CMakeFiles/appGroceryPOS.dir/flags.make
 CMakeFiles/appGroceryPOS.dir/appGroceryPOS_autogen/mocs_compilation.cpp.o: appGroceryPOS_autogen/mocs_compilation.cpp
 CMakeFiles/appGroceryPOS.dir/appGroceryPOS_autogen/mocs_compilation.cpp.o: CMakeFiles/appGroceryPOS.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/appGroceryPOS.dir/appGroceryPOS_autogen/mocs_compilation.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/appGroceryPOS.dir/appGroceryPOS_autogen/mocs_compilation.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appGroceryPOS.dir/appGroceryPOS_autogen/mocs_compilation.cpp.o -MF CMakeFiles/appGroceryPOS.dir/appGroceryPOS_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/appGroceryPOS.dir/appGroceryPOS_autogen/mocs_compilation.cpp.o -c "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/appGroceryPOS_autogen/mocs_compilation.cpp"
 
 CMakeFiles/appGroceryPOS.dir/appGroceryPOS_autogen/mocs_compilation.cpp.i: cmake_force
@@ -187,7 +201,7 @@ CMakeFiles/appGroceryPOS.dir/appGroceryPOS_autogen/mocs_compilation.cpp.s: cmake
 CMakeFiles/appGroceryPOS.dir/main.cpp.o: CMakeFiles/appGroceryPOS.dir/flags.make
 CMakeFiles/appGroceryPOS.dir/main.cpp.o: /home/shaheer/Desktop/pf\ lab\ project/PROGRAMMING-LAB-/main.cpp
 CMakeFiles/appGroceryPOS.dir/main.cpp.o: CMakeFiles/appGroceryPOS.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/appGroceryPOS.dir/main.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/appGroceryPOS.dir/main.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appGroceryPOS.dir/main.cpp.o -MF CMakeFiles/appGroceryPOS.dir/main.cpp.o.d -o CMakeFiles/appGroceryPOS.dir/main.cpp.o -c "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/main.cpp"
 
 CMakeFiles/appGroceryPOS.dir/main.cpp.i: cmake_force
@@ -201,7 +215,7 @@ CMakeFiles/appGroceryPOS.dir/main.cpp.s: cmake_force
 CMakeFiles/appGroceryPOS.dir/appgrocerypos_qmltyperegistrations.cpp.o: CMakeFiles/appGroceryPOS.dir/flags.make
 CMakeFiles/appGroceryPOS.dir/appgrocerypos_qmltyperegistrations.cpp.o: appgrocerypos_qmltyperegistrations.cpp
 CMakeFiles/appGroceryPOS.dir/appgrocerypos_qmltyperegistrations.cpp.o: CMakeFiles/appGroceryPOS.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/appGroceryPOS.dir/appgrocerypos_qmltyperegistrations.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/appGroceryPOS.dir/appgrocerypos_qmltyperegistrations.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appGroceryPOS.dir/appgrocerypos_qmltyperegistrations.cpp.o -MF CMakeFiles/appGroceryPOS.dir/appgrocerypos_qmltyperegistrations.cpp.o.d -o CMakeFiles/appGroceryPOS.dir/appgrocerypos_qmltyperegistrations.cpp.o -c "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/appgrocerypos_qmltyperegistrations.cpp"
 
 CMakeFiles/appGroceryPOS.dir/appgrocerypos_qmltyperegistrations.cpp.i: cmake_force
@@ -215,7 +229,7 @@ CMakeFiles/appGroceryPOS.dir/appgrocerypos_qmltyperegistrations.cpp.s: cmake_for
 CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_qmake_GroceryPOS.cpp.o: CMakeFiles/appGroceryPOS.dir/flags.make
 CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_qmake_GroceryPOS.cpp.o: .qt/rcc/qrc_qmake_GroceryPOS.cpp
 CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_qmake_GroceryPOS.cpp.o: CMakeFiles/appGroceryPOS.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_qmake_GroceryPOS.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_qmake_GroceryPOS.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_qmake_GroceryPOS.cpp.o -MF CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_qmake_GroceryPOS.cpp.o.d -o CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_qmake_GroceryPOS.cpp.o -c "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.qt/rcc/qrc_qmake_GroceryPOS.cpp"
 
 CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_qmake_GroceryPOS.cpp.i: cmake_force
@@ -229,7 +243,7 @@ CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_qmake_GroceryPOS.cpp.s: cmake_for
 CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_qmlcache_loader.cpp.o: CMakeFiles/appGroceryPOS.dir/flags.make
 CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_qmlcache_loader.cpp.o: .rcc/qmlcache/appGroceryPOS_qmlcache_loader.cpp
 CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_qmlcache_loader.cpp.o: CMakeFiles/appGroceryPOS.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_qmlcache_loader.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_qmlcache_loader.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_qmlcache_loader.cpp.o -MF CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_qmlcache_loader.cpp.o.d -o CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_qmlcache_loader.cpp.o -c "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.rcc/qmlcache/appGroceryPOS_qmlcache_loader.cpp"
 
 CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_qmlcache_loader.cpp.i: cmake_force
@@ -243,7 +257,7 @@ CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_qmlcache_loader.c
 CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Main_qml.cpp.o: CMakeFiles/appGroceryPOS.dir/flags.make
 CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Main_qml.cpp.o: .rcc/qmlcache/appGroceryPOS_Main_qml.cpp
 CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Main_qml.cpp.o: CMakeFiles/appGroceryPOS.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Main_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Main_qml.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Main_qml.cpp.o -MF CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Main_qml.cpp.o.d -o CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Main_qml.cpp.o -c "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.rcc/qmlcache/appGroceryPOS_Main_qml.cpp"
 
 CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Main_qml.cpp.i: cmake_force
@@ -257,7 +271,7 @@ CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Main_qml.cpp.s: c
 CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.o: CMakeFiles/appGroceryPOS.dir/flags.make
 CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.o: .rcc/qmlcache/appGroceryPOS_Billing_qml.cpp
 CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.o: CMakeFiles/appGroceryPOS.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.o -MF CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.o.d -o CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.o -c "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.rcc/qmlcache/appGroceryPOS_Billing_qml.cpp"
 
 CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.i: cmake_force
@@ -271,7 +285,7 @@ CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.s
 CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Management_qml.cpp.o: CMakeFiles/appGroceryPOS.dir/flags.make
 CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Management_qml.cpp.o: .rcc/qmlcache/appGroceryPOS_Management_qml.cpp
 CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Management_qml.cpp.o: CMakeFiles/appGroceryPOS.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Management_qml.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Management_qml.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Management_qml.cpp.o -MF CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Management_qml.cpp.o.d -o CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Management_qml.cpp.o -c "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.rcc/qmlcache/appGroceryPOS_Management_qml.cpp"
 
 CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Management_qml.cpp.i: cmake_force
@@ -282,10 +296,24 @@ CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Management_qml.cp
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Management_qml.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.rcc/qmlcache/appGroceryPOS_Management_qml.cpp" -o CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Management_qml.cpp.s
 
+CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.o: CMakeFiles/appGroceryPOS.dir/flags.make
+CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.o: .rcc/qmlcache/appGroceryPOS_Customers_qml.cpp
+CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.o: CMakeFiles/appGroceryPOS.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.o -MF CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.o.d -o CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.o -c "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp"
+
+CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp" > CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.i
+
+CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp" -o CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.s
+
 CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp.o: CMakeFiles/appGroceryPOS.dir/flags.make
 CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp.o: .qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp
 CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp.o: CMakeFiles/appGroceryPOS.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp.o -MF CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp.o.d -o CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp.o -c "/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/.qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp"
 
 CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp.i: cmake_force
@@ -306,6 +334,7 @@ appGroceryPOS_OBJECTS = \
 "CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Main_qml.cpp.o" \
 "CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.o" \
 "CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Management_qml.cpp.o" \
+"CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.o" \
 "CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp.o"
 
 # External object files for target appGroceryPOS
@@ -319,6 +348,7 @@ appGroceryPOS: CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_qm
 appGroceryPOS: CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Main_qml.cpp.o
 appGroceryPOS: CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.o
 appGroceryPOS: CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Management_qml.cpp.o
+appGroceryPOS: CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.o
 appGroceryPOS: CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp.o
 appGroceryPOS: CMakeFiles/appGroceryPOS.dir/build.make
 appGroceryPOS: CMakeFiles/appGroceryPOS.dir/compiler_depend.ts
@@ -331,7 +361,7 @@ appGroceryPOS: /usr/lib/x86_64-linux-gnu/libQt6Qml.so.6.10.2
 appGroceryPOS: /usr/lib/x86_64-linux-gnu/libQt6Network.so.6.10.2
 appGroceryPOS: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.10.2
 appGroceryPOS: CMakeFiles/appGroceryPOS.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_21) "Linking CXX executable appGroceryPOS"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/home/shaheer/Desktop/pf lab project/PROGRAMMING-LAB-/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_23) "Linking CXX executable appGroceryPOS"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/appGroceryPOS.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -346,6 +376,8 @@ CMakeFiles/appGroceryPOS.dir/depend: .qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp
 CMakeFiles/appGroceryPOS.dir/depend: .qt/rcc/qrc_qmake_GroceryPOS.cpp
 CMakeFiles/appGroceryPOS.dir/depend: .rcc/qmlcache/appGroceryPOS_Billing_qml.cpp
 CMakeFiles/appGroceryPOS.dir/depend: .rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.aotstats
+CMakeFiles/appGroceryPOS.dir/depend: .rcc/qmlcache/appGroceryPOS_Customers_qml.cpp
+CMakeFiles/appGroceryPOS.dir/depend: .rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.aotstats
 CMakeFiles/appGroceryPOS.dir/depend: .rcc/qmlcache/appGroceryPOS_Main_qml.cpp
 CMakeFiles/appGroceryPOS.dir/depend: .rcc/qmlcache/appGroceryPOS_Main_qml.cpp.aotstats
 CMakeFiles/appGroceryPOS.dir/depend: .rcc/qmlcache/appGroceryPOS_Management_qml.cpp

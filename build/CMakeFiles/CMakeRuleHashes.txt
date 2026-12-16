@@ -7,6 +7,7 @@ d0d0f6427f9212ec762dc0a2d5dacb6b .qt/appGroceryPOS_qml.txt
 ce4ee379430bbc7f8171d89d02076b9a .qt/rcc/qrc_qmake_GroceryPOS.cpp
 ce5f64c42e1f662453c3d40a6cdbbb2d .rcc/qmlcache/all_aotstats.aotstats
 98373a9212bdff7972ffad04f70169b6 .rcc/qmlcache/appGroceryPOS_Billing_qml.cpp
+97ab991a65afd1bab66ee8c5f4a3149d .rcc/qmlcache/appGroceryPOS_Customers_qml.cpp
 347f81126af4574add73a9db965449bc .rcc/qmlcache/appGroceryPOS_Main_qml.cpp
 26057b7d7089ab2af3d3b50af513d2fb .rcc/qmlcache/appGroceryPOS_Management_qml.cpp
 d262d24ed93b36d7182d47942e534819 .rcc/qmlcache/appGroceryPOS_qmlcache_loader.cpp

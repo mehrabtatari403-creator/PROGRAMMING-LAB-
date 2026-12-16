@@ -502,6 +502,30 @@ build/.rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/appGroceryPOS.dir/build.make CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.s
 .PHONY : build/.rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.s
 
+build/.rcc/qmlcache/appGroceryPOS_Customers_qml.o: build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.o
+.PHONY : build/.rcc/qmlcache/appGroceryPOS_Customers_qml.o
+
+# target to build an object file
+build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appGroceryPOS.dir/build.make CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.o
+.PHONY : build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.o
+
+build/.rcc/qmlcache/appGroceryPOS_Customers_qml.i: build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.i
+.PHONY : build/.rcc/qmlcache/appGroceryPOS_Customers_qml.i
+
+# target to preprocess a source file
+build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appGroceryPOS.dir/build.make CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.i
+.PHONY : build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.i
+
+build/.rcc/qmlcache/appGroceryPOS_Customers_qml.s: build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.s
+.PHONY : build/.rcc/qmlcache/appGroceryPOS_Customers_qml.s
+
+# target to generate assembly for a file
+build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/appGroceryPOS.dir/build.make CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.s
+.PHONY : build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.s
+
 build/.rcc/qmlcache/appGroceryPOS_Main_qml.o: build/.rcc/qmlcache/appGroceryPOS_Main_qml.cpp.o
 .PHONY : build/.rcc/qmlcache/appGroceryPOS_Main_qml.o
 
@@ -642,6 +666,9 @@ help:
 	@echo "... build/.rcc/qmlcache/appGroceryPOS_Billing_qml.o"
 	@echo "... build/.rcc/qmlcache/appGroceryPOS_Billing_qml.i"
 	@echo "... build/.rcc/qmlcache/appGroceryPOS_Billing_qml.s"
+	@echo "... build/.rcc/qmlcache/appGroceryPOS_Customers_qml.o"
+	@echo "... build/.rcc/qmlcache/appGroceryPOS_Customers_qml.i"
+	@echo "... build/.rcc/qmlcache/appGroceryPOS_Customers_qml.s"
 	@echo "... build/.rcc/qmlcache/appGroceryPOS_Main_qml.o"
 	@echo "... build/.rcc/qmlcache/appGroceryPOS_Main_qml.i"
 	@echo "... build/.rcc/qmlcache/appGroceryPOS_Main_qml.s"

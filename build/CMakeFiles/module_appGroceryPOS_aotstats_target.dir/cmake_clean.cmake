@@ -1,6 +1,8 @@
 file(REMOVE_RECURSE
   ".rcc/qmlcache/appGroceryPOS_Billing_qml.cpp"
   ".rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.aotstats"
+  ".rcc/qmlcache/appGroceryPOS_Customers_qml.cpp"
+  ".rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.aotstats"
   ".rcc/qmlcache/appGroceryPOS_Main_qml.cpp"
   ".rcc/qmlcache/appGroceryPOS_Main_qml.cpp.aotstats"
   ".rcc/qmlcache/appGroceryPOS_Management_qml.cpp"

@@ -10,6 +10,7 @@ appGroceryPOS: \
   CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Main_qml.cpp.o \
   CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.o \
   CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Management_qml.cpp.o \
+  CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.o \
   CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp.o \
   /usr/lib/x86_64-linux-gnu/libQt6Quick.so.6.10.2 \
   /usr/lib/x86_64-linux-gnu/libQt6OpenGL.so.6.10.2 \
@@ -142,6 +143,8 @@ CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Main_qml.cpp.o:
 CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Billing_qml.cpp.o:
 
 CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Management_qml.cpp.o:
+
+CMakeFiles/appGroceryPOS.dir/build/.rcc/qmlcache/appGroceryPOS_Customers_qml.cpp.o:
 
 CMakeFiles/appGroceryPOS.dir/build/.qt/rcc/qrc_appGroceryPOS_raw_qml_0.cpp.o:
 
