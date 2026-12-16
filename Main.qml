@@ -8,12 +8,13 @@ ApplicationWindow {
     title: "Grocery POS"
 
     property bool showBilling: false
+    property bool showManagement: false
 
     // SPLASH SCREEN
     Rectangle {
         anchors.fill: parent
         color: "#1DB954"
-        visible: !showBilling
+        visible: !showBilling && !showManagement
 
         Column {
             anchors.centerIn: parent
@@ -42,6 +43,11 @@ ApplicationWindow {
                 anchors.horizontalCenter: parent.horizontalCenter
                 onClicked: showBilling = true
             }
+            Button {
+                text: "Go to Management →"
+                anchors.horizontalCenter: parent.horizontalCenter
+                onClicked: showManagement = true
+            }
         }
     }
 
@@ -49,5 +55,11 @@ ApplicationWindow {
     Billing {
         anchors.fill: parent
         visible: showBilling
+    }
+
+    // MANAGEMENT SCREEN - Member 3
+    Management {
+        anchors.fill: parent
+        visible: showManagement
     }
 }
