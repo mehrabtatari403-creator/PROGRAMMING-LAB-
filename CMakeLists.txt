@@ -21,6 +21,9 @@ qt_add_qml_module(appHelloQt
         PurchaseHistory.qml
         BarcodePage.qml
         ExpiryPage.qml
+        StockCount.qml
+        PurchaseReturns.qml
+        ReorderList.qml
     SOURCES productstore.h productstore.cpp
     purchasestore.h purchasestore.cpp
 )

@@ -2,6 +2,7 @@ import QtQuick
 import QtQuick.Controls.Basic
 
 ApplicationWindow {
+    id: root
     width: 1000
     height: 650
     minimumWidth: 400
@@ -9,7 +10,7 @@ ApplicationWindow {
     visible: true
     title: qsTr("Tatari Super Market")
 
-    // "stock", "purchase" or "history"
+    // stock, purchase, history, barcode, expiry, stockcount
     property string currentPage: "stock"
 
     Column {
@@ -24,25 +25,51 @@ ApplicationWindow {
 
             Button {
                 text: "Stock Management"
-                onClicked: currentPage = "stock"
+                onClicked:root.currentPage = "stock"
             }
 
             Button {
                 text: "Purchase Management"
-                onClicked: currentPage = "purchase"
+                onClicked:root.currentPage = "purchase"
             }
 
             Button {
                 text: "Purchase History"
-                onClicked: currentPage = "history"
+                onClicked:root.currentPage = "history"
+            }
+            Button {
+                text: "Barcode Labels"
+                onClicked:root.currentPage = "barcode"
+            }
+
+            Button {
+                text: "Expiry Tracking"
+                onClicked:root.currentPage = "expiry"
+            }
+            Button {
+                text: "Stock Count"
+                onClicked: root.currentPage = "stockcount"
+            }
+            Button {
+                text: "Purchase Returns"
+                onClicked: root.currentPage = "returns"
+            }
+            Button {
+                text: "Reorder List"
+                onClicked: root.currentPage = "reorder"
             }
         }
 
         Loader {
             width: parent.width
             height: parent.height - 55
-            source: currentPage === "purchase" ? "PurchasePage.qml"
-                  : currentPage === "history" ? "PurchaseHistory.qml"
+            source: root.currentPage === "purchase" ? "PurchasePage.qml"
+                  : root.currentPage === "history" ? "PurchaseHistory.qml"
+                  : root.currentPage === "barcode" ? "BarcodePage.qml"
+                  : root.currentPage === "expiry" ? "ExpiryPage.qml"
+                  : root.currentPage === "stockcount" ? "StockCount.qml"
+                  : root.currentPage === "returns" ? "PurchaseReturns.qml"
+                  : root.currentPage === "reorder" ? "ReorderList.qml"
                   : "StockPage.qml"
         }
     }
