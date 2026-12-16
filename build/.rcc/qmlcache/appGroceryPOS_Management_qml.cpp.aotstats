@@ -26,7 +26,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 52,
+                            "line": 53,
                             "message": ""
                         },
                         {
@@ -34,16 +34,8 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 57,
+                            "line": 58,
                             "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 34,
-                            "durationMicroseconds": 0,
-                            "functionName": "text",
-                            "line": 59,
-                            "message": "Cannot access value for name name"
                         },
                         {
                             "codegenResult": 2,
@@ -51,30 +43,78 @@
                             "durationMicroseconds": 0,
                             "functionName": "text",
                             "line": 60,
+                            "message": "Cannot access value for name name"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 61,
                             "message": "Cannot access value for name amount"
                         },
                         {
+                            "codegenResult": 2,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 85,
+                            "message": "Could not find signal \"clicked\"."
+                        },
+                        {
                             "codegenResult": 0,
-                            "column": 23,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 99,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 71,
+                            "line": 104,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
-                            "column": 22,
+                            "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 75,
+                            "line": 106,
+                            "message": "Cannot access value for name pname"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 107,
+                            "message": "Cannot access value for name discount"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 31,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 119,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 123,
                             "message": "Cannot access value for name totalAmount"
                         },
                         {
                             "codegenResult": 2,
-                            "column": 22,
+                            "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 76,
+                            "line": 124,
                             "message": "Cannot access value for name totalMembers"
                         }
                     ],

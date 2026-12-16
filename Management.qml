@@ -38,15 +38,16 @@ Rectangle {
             onClicked: {
                 if(expenseName.text !== "" && expenseAmount.text !== "") {
                     totalAmount += parseInt(expenseAmount.text)
-expenseModel.append({"name": expenseName.text, "amount": expenseAmount.text})
-expenseName.text = ""
+                    expenseModel.append({"name": expenseName.text, "amount": expenseAmount.text})
+                    expenseName.text = ""
+                    expenseAmount.text = ""
                 }
             }
         }
 
         ListView {
             Layout.fillWidth: true
-            Layout.fillHeight: true
+            Layout.preferredHeight: 150
             model: ListModel { id: expenseModel }
             delegate: Rectangle {
                 width: parent.width
@@ -61,20 +62,67 @@ expenseName.text = ""
                 }
             }
         }
+
+        // ---- PROMOTIONS - Member 3 ----
+        Text {
+            text: "Promotions"
+            font.pixelSize: 18
+            font.bold: true
+        }
+
+        TextField {
+            id: promoName
+            placeholderText: "Promotion name - e.g. Eid Sale"
+            Layout.fillWidth: true
+        }
+        TextField {
+            id: promoDiscount
+            placeholderText: "Discount % - e.g. 10"
+            Layout.fillWidth: true
+        }
+        Button {
+            text: "Add Promotion"
+            onClicked: {
+                if(promoName.text !== "" && promoDiscount.text !== "") {
+                    promoModel.append({"pname": promoName.text, "discount": promoDiscount.text})
+                    promoName.text = ""
+                    promoDiscount.text = ""
+                }
+            }
+        }
+
+        ListView {
+            Layout.fillWidth: true
+            Layout.preferredHeight: 120
+            model: ListModel { id: promoModel }
+            delegate: Rectangle {
+                width: parent.width
+                height: 40
+                color: "#FFF3CD"
+                border.color: "#DDDDDD"
+                RowLayout {
+                    anchors.fill: parent
+                    anchors.margins: 10
+                    Text { text: pname; Layout.fillWidth: true }
+                    Text { text: discount + "% OFF"; font.bold: true }
+                }
+            }
+        }
+
         Rectangle {
-    Layout.fillWidth: true
-    height: 110
-    color: "#DCEEFF"
-    radius: 10
+            Layout.fillWidth: true
+            height: 110
+            color: "#DCEEFF"
+            radius: 10
 
-    ColumnLayout {
-        anchors.fill: parent
-        anchors.margins: 12
+            ColumnLayout {
+                anchors.fill: parent
+                anchors.margins: 12
 
-        Text { text: "Monthly Report"; font.pixelSize: 20; font.bold: true }
-        Text { text: "Total Expense: Rs " + totalAmount; font.pixelSize: 16 }
-        Text { text: "Per Member Share: Rs " + (totalMembers > 0 ? totalAmount / totalMembers : 0); font.pixelSize: 16 }
-    }
-}
+                Text { text: "Monthly Report"; font.pixelSize: 20; font.bold: true }
+                Text { text: "Total Expense: Rs " + totalAmount; font.pixelSize: 16 }
+                Text { text: "Per Member Share: Rs " + (totalMembers > 0 ? totalAmount / totalMembers : 0); font.pixelSize: 16 }
+            }
+        }
     }
 }
