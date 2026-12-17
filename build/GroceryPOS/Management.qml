@@ -178,6 +178,61 @@ Rectangle {
                 }
             }
 
+                        // ---- LOYALTY POINTS ----
+            Text {
+                text: "Loyalty Points"
+                font.pixelSize: 18
+                font.bold: true
+                Layout.leftMargin: 20
+            }
+
+            TextField {
+                id: loyaltyCustomer
+                placeholderText: "Customer Name - e.g. Adnan"
+                Layout.fillWidth: true
+                Layout.leftMargin: 20
+                Layout.rightMargin: 20
+            }
+            TextField {
+                id: loyaltyPoints
+                placeholderText: "Points - e.g. 100"
+                Layout.fillWidth: true
+                Layout.leftMargin: 20
+                Layout.rightMargin: 20
+            }
+            Button {
+                text: "Add Points"
+                Layout.leftMargin: 20
+                onClicked: {
+                    if(loyaltyCustomer.text !== "" && loyaltyPoints.text !== "") {
+                        loyaltyModel.append({"lname": loyaltyCustomer.text, "lpoints": loyaltyPoints.text})
+                        loyaltyCustomer.text = ""
+                        loyaltyPoints.text = ""
+                    }
+                }
+            }
+
+            ListView {
+                Layout.fillWidth: true
+                Layout.preferredHeight: 100
+                Layout.leftMargin: 20
+                Layout.rightMargin: 20
+                interactive: false
+                model: ListModel { id: loyaltyModel }
+                delegate: Rectangle {
+                    width: parent.width
+                    height: 40
+                    color: "#E8F5E9"
+                    border.color: "#DDDDDD"
+                    RowLayout {
+                        anchors.fill: parent
+                        anchors.margins: 10
+                        Text { text: lname; Layout.fillWidth: true }
+                        Text { text: lpoints + " pts"; font.bold: true }
+                    }
+                }
+            }
+
             Rectangle {
                 Layout.fillWidth: true
                 Layout.preferredHeight: 110
