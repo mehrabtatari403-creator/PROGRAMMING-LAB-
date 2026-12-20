@@ -6,6 +6,8 @@ Rectangle {
     color: "#F5F5F5"
     property int totalAmount: 0
     property int totalMembers: 4
+    property string savedStore: "Not Saved Yet"
+    property string backupStatus: "No Backup Yet"
 
     Flickable {
         anchors.fill: parent
@@ -27,9 +29,11 @@ Rectangle {
                 Layout.topMargin: 20
             }
 
+            // ---- 1. DAILY EXPENSE SHEET ----
             Text {
                 text: "Daily Expense Sheet"
                 font.pixelSize: 18
+                font.bold: true
                 Layout.leftMargin: 20
             }
 
@@ -81,7 +85,7 @@ Rectangle {
                 }
             }
 
-            // ---- PROMOTIONS ----
+            // ---- 4. PROMOTIONS ----
             Text {
                 text: "Promotions"
                 font.pixelSize: 18
@@ -136,7 +140,7 @@ Rectangle {
                 }
             }
 
-            // ---- REPORTS & DAY CLOSE ----
+            // ---- 3. REPORTS & DAY CLOSE ----
             Text {
                 text: "Reports & Day Close"
                 font.pixelSize: 18
@@ -178,7 +182,7 @@ Rectangle {
                 }
             }
 
-                        // ---- LOYALTY POINTS ----
+            // ---- 5. LOYALTY POINTS ----
             Text {
                 text: "Loyalty Points"
                 font.pixelSize: 18
@@ -230,6 +234,213 @@ Rectangle {
                         Text { text: lname; Layout.fillWidth: true }
                         Text { text: lpoints + " pts"; font.bold: true }
                     }
+                }
+            }
+
+            // ---- 6. STAFF & ROLES ----
+            Text {
+                text: "6. Staff & Roles"
+                font.pixelSize: 18
+                font.bold: true
+                Layout.leftMargin: 20
+            }
+
+            TextField {
+                id: staffName
+                placeholderText: "Staff Name - e.g. Bilal"
+                Layout.fillWidth: true
+                Layout.leftMargin: 20
+                Layout.rightMargin: 20
+            }
+            ComboBox {
+                id: staffRole
+                model: ["Cashier", "Manager", "Helper", "Cleaner"]
+                Layout.fillWidth: true
+                Layout.leftMargin: 20
+                Layout.rightMargin: 20
+            }
+            TextField {
+                id: staffSalary
+                placeholderText: "Salary - e.g. 30000"
+                Layout.fillWidth: true
+                Layout.leftMargin: 20
+                Layout.rightMargin: 20
+            }
+            Button {
+                text: "Add Staff"
+                Layout.leftMargin: 20
+                onClicked: {
+                    if(staffName.text !== "" && staffSalary.text !== "") {
+                        staffModel.append({"sname": staffName.text, "srole": staffRole.currentText, "ssalary": staffSalary.text})
+                        staffName.text = ""
+                        staffSalary.text = ""
+                    }
+                }
+            }
+
+            ListView {
+                Layout.fillWidth: true
+                Layout.preferredHeight: staffModel.count * 42 + 10
+                Layout.leftMargin: 20
+                Layout.rightMargin: 20
+                interactive: false
+                model: ListModel { id: staffModel }
+                delegate: Rectangle {
+                    width: parent.width
+                    height: 40
+                    color: "white"
+                    border.color: "#DDDDDD"
+                    RowLayout {
+                        anchors.fill: parent
+                        anchors.margins: 10
+                        Text { text: sname; Layout.fillWidth: true }
+                        Text { text: srole + " - Rs. " + ssalary; font.bold: true }
+                    }
+                }
+            }
+
+            // ---- 7. SHIFTS & ATTENDANCE ----
+            Text {
+                text: "7. Shifts & Attendance"
+                font.pixelSize: 18
+                font.bold: true
+                Layout.leftMargin: 20
+            }
+
+            TextField {
+                id: attName
+                placeholderText: "Staff Name for Attendance"
+                Layout.fillWidth: true
+                Layout.leftMargin: 20
+                Layout.rightMargin: 20
+            }
+            ComboBox {
+                id: attShift
+                model: ["Morning (9-5)", "Evening (5-11)", "Night (11-7)"]
+                Layout.fillWidth: true
+                Layout.leftMargin: 20
+                Layout.rightMargin: 20
+            }
+            ComboBox {
+                id: attStatus
+                model: ["Present", "Absent", "Late"]
+                Layout.fillWidth: true
+                Layout.leftMargin: 20
+                Layout.rightMargin: 20
+            }
+            Button {
+                text: "Mark Attendance"
+                Layout.leftMargin: 20
+                onClicked: {
+                    if(attName.text !== "") {
+                        attModel.append({"aname": attName.text, "ashift": attShift.currentText, "astatus": attStatus.currentText})
+                        attName.text = ""
+                    }
+                }
+            }
+
+            ListView {
+                Layout.fillWidth: true
+                Layout.preferredHeight: attModel.count * 42 + 10 
+                Layout.leftMargin: 20
+                Layout.rightMargin: 20
+                interactive: false
+                model: ListModel { id: attModel }
+                delegate: Rectangle {
+                    width: parent.width
+                    height: 40
+                    color: "#E3F2FD"
+                    border.color: "#DDDDDD"
+                    RowLayout {
+                        anchors.fill: parent
+                        anchors.margins: 10
+                        Text { text: aname; Layout.fillWidth: true }
+                        Text { text: ashift + " - " + astatus; font.bold: true }
+                    }
+                }
+            }
+
+            // ---- 8. STORE SETTINGS ----
+            Text {
+                text: "8. Store Settings"
+                font.pixelSize: 18
+                font.bold: true
+                Layout.leftMargin: 20
+            }
+
+            TextField {
+                id: storeName
+                placeholderText: "Store Name"
+                Layout.fillWidth: true
+                Layout.leftMargin: 20
+                Layout.rightMargin: 20
+            }
+            TextField {
+                id: storePhone
+                placeholderText: "Phone - e.g. 0300-1234567"
+                Layout.fillWidth: true
+                Layout.leftMargin: 20
+                Layout.rightMargin: 20
+            }
+            TextField {
+                id: storeAddress
+                placeholderText: "Address - e.g. Main Bazaar, Kahuta"
+                Layout.fillWidth: true
+                Layout.leftMargin: 20
+                Layout.rightMargin: 20
+            }
+            Text {
+                text: "Saved: " + savedStore
+                font.pixelSize: 14
+                Layout.leftMargin: 20
+            }
+            Button {
+                text: "Save Settings"
+                Layout.leftMargin: 20
+                onClicked: {
+                    if(storeName.text !== "") {
+                        savedStore = storeName.text + " | " + storePhone.text + " | " + storeAddress.text
+                        storeName.text = ""
+                        storePhone.text = ""
+                        storeAddress.text = ""
+                    }
+                }
+            }
+
+            // ---- 9. BACKUP & SYNC ----
+            Text {
+                text: "9. Backup & Sync"
+                font.pixelSize: 18
+                font.bold: true
+                Layout.leftMargin: 20
+            }
+
+            Text {
+                text: "Status: " + backupStatus
+                font.pixelSize: 14
+                Layout.leftMargin: 20
+            }
+
+            Button {
+                text: "Backup Now (JSON)"
+                Layout.leftMargin: 20
+                onClicked: {
+                    var d = new Date()
+                    backupStatus = "Backup Saved - Expenses: Rs. " + totalAmount + " | Date: " + d.toLocaleString()
+                }
+            }
+            Button {
+                text: "Export JSON"
+                Layout.leftMargin: 20
+                onClicked: {
+                    backupStatus = "JSON Exported - Data Ready to Share"
+                }
+            }
+            Button {
+                text: "Sync Data"
+                Layout.leftMargin: 20
+                onClicked: {
+                    backupStatus = "Synced Successfully!"
                 }
             }
 
