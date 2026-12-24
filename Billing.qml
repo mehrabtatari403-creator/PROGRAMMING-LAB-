@@ -1,78 +1,101 @@
 import QtQuick
 import QtQuick.Controls
-import QtQuick.Layouts
+import QtQuick.Window
 
-Item {
-    width: 900
-    height: 600
+Rectangle {
+    anchors.fill: parent
+    color: "#F5F5F5"
 
-    Rectangle {
+    property int total: 0
+
+    Column {
         anchors.fill: parent
-        color: "#F5F5F5"
+        anchors.margins: 16
+        spacing: 10
 
-        ColumnLayout {
-            anchors.fill: parent
-            anchors.margins: 20
-            spacing: 15
-
+        Row {
+            spacing: 10
+            Button {
+                text: "⬅ Back"
+                onClicked: ApplicationWindow.window.currentScreen = "dashboard"
+            }
             Text {
-                text: "🧾 Billing - Grocery POS"
+                text: "Billing"
                 font.pixelSize: 28
                 font.bold: true
-                color: "#1DB954"
             }
+        }
 
-            // Product Row 1
-            Rectangle {
-                Layout.fillWidth: true
-                height: 60
-                color: "white"
-                radius: 10
-                RowLayout {
-                    anchors.fill: parent
-                    anchors.margins: 10
-                    Text { text: "🍎 Apple - Rs 150"; font.pixelSize: 18; Layout.fillWidth: true }
-                    Text { text: "Qty: 2"; font.pixelSize: 18 }
-                    Text { text: "Rs 300"; font.pixelSize: 18; font.bold: true }
-                }
+        Row {
+            spacing: 10
+            TextField {
+                id: itemName
+                placeholderText: "Cheez ka naam likho - jaise Doodh"
+                width: 300
             }
-
-            // Product Row 2
-            Rectangle {
-                Layout.fillWidth: true
-                height: 60
-                color: "white"
-                radius: 10
-                RowLayout {
-                    anchors.fill: parent
-                    anchors.margins: 10
-                    Text { text: "🥛 Milk - Rs 250"; font.pixelSize: 18; Layout.fillWidth: true }
-                    Text { text: "Qty: 1"; font.pixelSize: 18 }
-                    Text { text: "Rs 250"; font.pixelSize: 18; font.bold: true }
-                }
+            TextField {
+                id: itemPrice
+                placeholderText: "Price"
+                width: 120
+                inputMethodHints: Qt.ImhDigitsOnly
             }
-
-            // Total Box
-            Rectangle {
-                Layout.fillWidth: true
-                height: 70
-                color: "#1DB954"
-                radius: 10
-                RowLayout {
-                    anchors.fill: parent
-                    anchors.margins: 15
-                    Text { text: "TOTAL"; font.pixelSize: 22; font.bold: true; color: "white"; Layout.fillWidth: true }
-                    Text { text: "Rs 550"; font.pixelSize: 24; font.bold: true; color: "white" }
-                }
-            }
-
             Button {
-                text: "Print Invoice 🖨️"
-                Layout.fillWidth: true
-                height: 50
-                font.pixelSize: 18
-                onClicked: console.log("Invoice Printed")
+                text: "Add +"
+                onClicked: {
+                    if (itemName.text !== "" && itemPrice.text !== "") {
+                        cartModel.append({"name": itemName.text, "price": Number(itemPrice.text)})
+                        total += Number(itemPrice.text)
+                        itemName.text = ""
+                        itemPrice.text = ""
+                    }
+                }
             }
+        }
+
+        ListView {
+            width: parent.width
+            height: 280
+            model: ListModel { id: cartModel }
+            delegate: Rectangle {
+                width: parent.width
+                height: 40
+                color: "white"
+                border.color: "#DDDDDD"
+                Row {
+                    anchors.centerIn: parent
+                    spacing: 20
+                    Text { text: name; font.pixelSize: 16; width: 200 }
+                    Text { text: "Rs. " + price; font.pixelSize: 16; font.bold: true }
+                }
+            }
+        }
+
+        Text {
+            text: "Total: Rs. " + total
+            font.pixelSize: 24
+            font.bold: true
+        }
+
+        Row {
+            spacing: 10
+            Button {
+                text: "⏸ Hold Bill"
+                onClicked: ApplicationWindow.window.currentScreen = "held"
+            }
+            Button {
+                text: "🧾 Checkout / Invoice"
+                onClicked: ApplicationWindow.window.currentScreen = "invoice"
+            }
+            Button {
+                text: "Clear"
+                onClicked: { cartModel.clear(); total = 0 }
+            }
+        }
+
+        Text {
+            text: "Test ke liye: Doodh 200 likh ke Add dabao"
+            color: "grey"
+            font.pixelSize: 12
         }
     }
 }

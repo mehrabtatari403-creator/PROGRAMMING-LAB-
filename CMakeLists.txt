@@ -22,6 +22,21 @@ qt_add_qml_module(appGroceryPOS
     QML_FILES
     Main.qml
     Billing.qml
+        Splash.qml
+        Login.qml
+        Dashboard.qml
+        Invoice.qml
+        Returns.qml
+        HeldBills.qml
+        MoreHub.qml
+        splash.qml
+        login.qml
+        dashboard.qml
+        invoice.qml
+        returns.qml
+        HeldBills.qml
+        MoreHub.qml
+        invoice.qml
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.

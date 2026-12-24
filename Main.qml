@@ -2,52 +2,33 @@ import QtQuick
 import QtQuick.Controls
 
 ApplicationWindow {
-    width: 900
-    height: 600
+    id: root
+    width: 1100
+    height: 700
     visible: true
     title: "Grocery POS"
 
-    property bool showBilling: false
-
-    // SPLASH SCREEN
-    Rectangle {
-        anchors.fill: parent
-        color: "#1DB954"
-        visible: !showBilling
-
-        Column {
-            anchors.centerIn: parent
-            spacing: 15
-            Text {
-                text: "🛒 Grocery POS"
-                font.pixelSize: 48
-                font.bold: true
-                color: "white"
-                anchors.horizontalCenter: parent.horizontalCenter
-            }
-            Text {
-                text: "Billing System - Member 1"
-                font.pixelSize: 22
-                color: "white"
-                anchors.horizontalCenter: parent.horizontalCenter
-            }
-            Text {
-                text: "Loading..."
-                font.pixelSize: 16
-                color: "white"
-                anchors.horizontalCenter: parent.horizontalCenter
-            }
-            Button {
-                text: "Go to Billing →"
-                anchors.horizontalCenter: parent.horizontalCenter
-                onClicked: showBilling = true
-            }
-        }
+    property string currentScreen: "splash"
+    Timer {
+        interval: 2000
+        running: currentScreen === "splash"
+        repeat: false
+        onTriggered: currentScreen = "login"
     }
 
-    // BILLING SCREEN
-    Billing {
+    Loader {
+        id: mainLoader
         anchors.fill: parent
-        visible: showBilling
+        source: {
+            if (currentScreen === "splash") return "splash.qml"
+            if (currentScreen === "login") return "login.qml"
+            if (currentScreen === "dashboard") return "dashboard.qml"
+            if (currentScreen === "billing") return "Billing.qml"
+            if (currentScreen === "held") return "HeldBills.qml"
+            if (currentScreen === "returns") return "returns.qml"
+            if (currentScreen === "invoice") return "invoice.qml"
+            if (currentScreen === "more") return "MoreHub.qml"
+            return "dashboard.qml"
+        }
     }
 }
